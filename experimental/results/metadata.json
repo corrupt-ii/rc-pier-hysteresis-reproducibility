@@ -1,0 +1,12 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "source_hashes": {
+    "source_observations.csv.gz": "25e70e4a75362168ba9104c7f4cd7b57e09adb90a9e5ec15d1948577d5b17602",
+    "new_observations.csv.gz": "52c7ef9db06c1ed980459fbc9c9c294df360cbf2ae2c46d55611418788bf5270",
+    "source_anchors.csv": "64ced0f2be02209064b9320e34260191867bb863275c050c2d23bcf453359a8f",
+    "mechanical_anchors.csv": "48f21348433744ee40263d6d28d1105bd100ee4f7b45ea92a3a5119ca2793c9d",
+    "model_core.py": "b7bc089df7e4354fdce82e53c18a82f15ef2da0d528b5d1c30ad67f473ae1933",
+    "coefficients.npz": "be93fa35cbbfc980369ea1cccea3ba65dab4db83d682270d555ae028e8cd074e"
+  }
+}

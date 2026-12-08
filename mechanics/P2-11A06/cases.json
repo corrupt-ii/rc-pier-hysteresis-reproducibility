@@ -1,0 +1,58 @@
+[
+  {
+    "case": "BASE",
+    "b": 0.01,
+    "eps_co": null,
+    "fyh": 668.1019816917,
+    "fy": 471.6013988412,
+    "changed": "none"
+  },
+  {
+    "case": "B_LS_A",
+    "b": 0.011456756582920684,
+    "eps_co": null,
+    "fyh": 668.1019816917,
+    "fy": 471.6013988412,
+    "changed": "steel hardening b only; derived from bilinear proxy"
+  },
+  {
+    "case": "B_LS_B",
+    "b": 0.014137147911701044,
+    "eps_co": null,
+    "fyh": 668.1019816917,
+    "fy": 471.6013988412,
+    "changed": "steel hardening b only; derived from bilinear proxy"
+  },
+  {
+    "case": "B_LS_C",
+    "b": 0.009377021699094034,
+    "eps_co": null,
+    "fyh": 668.1019816917,
+    "fy": 471.6013988412,
+    "changed": "steel hardening b only; derived from bilinear proxy"
+  },
+  {
+    "case": "C_PC_A",
+    "b": 0.01,
+    "eps_co": 0.0028285185317051,
+    "fyh": 668.1019816917,
+    "fy": 471.6013988412,
+    "changed": "cover peak strain and dependent core peak strain; fc fixed"
+  },
+  {
+    "case": "C_PC_B",
+    "b": 0.01,
+    "eps_co": 0.0028479628442834,
+    "fyh": 668.1019816917,
+    "fy": 471.6013988412,
+    "changed": "cover peak strain and dependent core peak strain; fc fixed"
+  },
+  {
+    "case": "H_88ksi",
+    "b": 0.01,
+    "eps_co": null,
+    "fyh": 606.7386417839999,
+    "fy": 471.6013988412,
+    "changed": "spiral strength/confinement only"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "stage": "P2-09",
+  "source_archives": 14,
+  "source_archive_crc_pass": 14,
+  "final_cases": 19,
+  "openSeesPy_versions": [
+    "3.8.0"
+  ],
+  "lateral_states": 49902,
+  "accepted_states_including_gravity": 50282,
+  "completed_targets": 258,
+  "nonzero_solver_return_codes": 0,
+  "rejected_committed_states": 0,
+  "max_test_norm": 9.999357718952196e-09,
+  "max_iterations": 4,
+  "section_query_records": 1996080,
+  "section_query_ok": 1996080,
+  "fiber_query_records": 7784712,
+  "fiber_query_ok": 7784712,
+  "max_horizontal_equilibrium_error_N": 4.5142027374822646e-05,
+  "max_vertical_equilibrium_error_N": 4.6100467443466187e-08,
+  "max_moment_equilibrium_error_Nmm": 0.2800450921058655,
+  "max_section_axial_force_error_N": 0.9254749254323542,
+  "max_base_section_moment_mismatch_Nmm": 0.0016805380582809,
+  "max_interelement_moment_jump_Nmm": 0.0138254668563604,
+  "max_path_match_force_diff_N": 8.731149137020111e-11,
+  "max_path_match_displacement_diff_mm": 8.881784197001252e-16,
+  "max_horizontal_work_reconstruction_diff_J": 1.4210854715202004e-14,
+  "max_vertical_work_reconstruction_diff_J": 3.410605131648481e-13,
+  "interface_preflight_pass_cases": 19,
+  "physical_validation_cases": 0,
+  "formal_mesh_convergence_cases": 0,
+  "AI_label_ready_cases": 0,
+  "regularization_modes": [
+    "off"
+  ],
+  "V85_pointwise_GCI_rows": 57042,
+  "V85_pointwise_conditional_rows": 35805,
+  "V85_M4_status": "Not eligible; 16/30 targets, 42 failures; last accepted displacement 41.923 mm"
+}

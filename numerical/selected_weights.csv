@@ -1,0 +1,13 @@
+fold,kind,lambda_pair,repeat_ridge,mean_inner_score,n_inner_folds
+large_FIXED100_LARGE,D,0.0,0.1,1.0,2
+large_FIXED100_LARGE,NR,10.0,10.0,0.62973521860259,2
+large_FIXED50_LARGE,D,0.0,0.1,1.0,2
+large_FIXED50_LARGE,NR,1.0,10.0,0.6203365789707207,2
+large_FIXED75_LARGE,D,0.0,0.1,1.0,2
+large_FIXED75_LARGE,NR,1.0,10.0,0.4821304108298927,2
+large_V85_BASE_FIXED625,D,0.0,0.1,1.0,3
+large_V85_BASE_FIXED625,NR,1.0,0.1,0.7295006988442064,3
+path_holdout,D,0.1,0.1,0.9989026476018866,3
+path_holdout,NR,1.0,0.1,0.8953454757955726,3
+path_and_axial075_holdout,D,0.0,0.1,1.0,2
+path_and_axial075_holdout,NR,1.0,10.0,0.4821304108298927,2

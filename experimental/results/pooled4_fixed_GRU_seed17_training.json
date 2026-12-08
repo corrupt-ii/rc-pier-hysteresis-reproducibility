@@ -1,0 +1,24 @@
+{
+  "protocol": "pooled4_fixed",
+  "seed": 17,
+  "status": "ARCHIVED_WEIGHT_REPLAY",
+  "train": [
+    "PEER815",
+    "PEER1015",
+    "TP-021",
+    "TP-024"
+  ],
+  "test": [
+    "TP-054",
+    "TP-055",
+    "TP-056",
+    "TP-057",
+    "TP-058",
+    "TP-059",
+    "TP-060",
+    "TP-061"
+  ],
+  "V": 9.59190995815997,
+  "loss": [],
+  "torch": "2.10.0+cpu"
+}

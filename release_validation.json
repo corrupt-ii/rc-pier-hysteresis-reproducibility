@@ -1,0 +1,18 @@
+{
+  "status": "RELEASE_CANDIDATE_NOT_PUBLISHED",
+  "numerical_cases": 19,
+  "numerical_states": 49902,
+  "included_Kawashima_rows": 99400,
+  "externally_obtained_PEER_rows": 4464,
+  "replay_protocols": 3,
+  "archived_GRU_weights": 9,
+  "replay_metrics_passed": 84,
+  "replay_max_absolute_metric_difference_percentage_points": 1.7763568394002505e-14,
+  "python_scripts_syntax_checked": 22,
+  "test_input": "historical PEER archived CSV converted to TXT local fixtures, not a new live download",
+  "OpenSees_rerun": false,
+  "new_training": false,
+  "fresh_environment_install_test": false,
+  "author_license_approved": false,
+  "DOI": null
+}

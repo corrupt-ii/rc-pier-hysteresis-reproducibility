@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+private_inputs/
+experimental/source/source_observations.csv.gz
+experimental/results/*pred*.csv.gz
+experimental/results/*checkpoint.pt
+mechanics/**/inputs/
+mechanics/**/outputs*/
+*.log
+experimental/local_replay/
+mechanics/P2-11A06/material_curves.csv
+mechanics/P2-11A07/results/

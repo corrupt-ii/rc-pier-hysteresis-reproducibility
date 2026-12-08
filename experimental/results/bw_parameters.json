@@ -1,0 +1,122 @@
+[
+  {
+    "protocol": "pooled4_fixed",
+    "model": "BW_n1",
+    "parameters": [
+      0.6463465964960515,
+      2.833889338521399e-22,
+      0.08587389356902997,
+      0.5271879508794878
+    ],
+    "cost": 0.03469516186989158,
+    "nfev": 12,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "all_start_costs": [
+      0.03469516187051532,
+      0.034695161871481084,
+      0.03469516186989158
+    ]
+  },
+  {
+    "protocol": "pooled4_fixed",
+    "model": "BW_path_degradation",
+    "parameters": [
+      0.25965618853956707,
+      0.173955375619598,
+      0.031761456158536906,
+      0.9288002269806818,
+      0.01097657626844632,
+      0.22262285646149424
+    ],
+    "cost": 0.014274041398616414,
+    "nfev": 16,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "all_start_costs": [
+      0.014274041398616414,
+      0.014274041399381989,
+      0.014274041399802226
+    ]
+  },
+  {
+    "protocol": "PEER_to_Yoneda",
+    "model": "BW_n1",
+    "parameters": [
+      0.6782193062490173,
+      1.692894303141285e-20,
+      0.08382639307659151,
+      0.5630822757383526
+    ],
+    "cost": 0.029656079815862987,
+    "nfev": 11,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "all_start_costs": [
+      0.029656079815984178,
+      0.02965607981611066,
+      0.029656079815862987
+    ]
+  },
+  {
+    "protocol": "PEER_to_Yoneda",
+    "model": "BW_path_degradation",
+    "parameters": [
+      0.22101762679493916,
+      0.2693406371620855,
+      0.01917242278703569,
+      0.9674841829171997,
+      0.012960715007559546,
+      0.20278793407749687
+    ],
+    "cost": 0.013176876239079888,
+    "nfev": 22,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "all_start_costs": [
+      0.013176876239079888,
+      0.013176876239707175,
+      0.013176876239579518
+    ]
+  },
+  {
+    "protocol": "Yoneda_to_PEER",
+    "model": "BW_n1",
+    "parameters": [
+      0.608681491425643,
+      1.471564594350092e-28,
+      0.08629370577378341,
+      0.49118580832135533
+    ],
+    "cost": 0.039187925058438974,
+    "nfev": 14,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "all_start_costs": [
+      0.039187925058438974,
+      0.039187925059323704,
+      0.03918792506171485
+    ]
+  },
+  {
+    "protocol": "Yoneda_to_PEER",
+    "model": "BW_path_degradation",
+    "parameters": [
+      0.22560103095052317,
+      0.16011463696867123,
+      0.02565130688090414,
+      0.855537554302856,
+      0.008673015211818739,
+      0.20874634989128465
+    ],
+    "cost": 0.0132370108242451,
+    "nfev": 20,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "all_start_costs": [
+      0.01323701082467078,
+      0.0132370108242451,
+      0.01323701082555885
+    ]
+  }
+]

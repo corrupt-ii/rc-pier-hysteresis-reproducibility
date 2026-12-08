@@ -1,0 +1,8 @@
+# Data dictionary
+- `experimental/source/kawashima_old_observations.csv.gz`: specimen (ID), step (chronological index), u_mm (displacement mm), force_N (original measured lateral load N).
+- `experimental/source/new_observations.csv.gz`: specimen, source_line, step, raw_force_kN/ raw_u_mm (CH001/CH002), axial_kN (CH003), revised_u_mm/revised_force_kN (CH008/CH009 where available); missing revised channels are not imputed.
+- `source_anchors.csv`, `mechanical_anchors.csv`: derived yield-force and yield-displacement scales, not measured yield values; see model_core.py and original readme.
+- `results/metrics_all_models.csv`: protocol, specimen, model, n, force_RMSE_kN, force_NRMSE_pct (RMSE / max absolute experimental force ×100), ref_peak_kN/pred_peak_kN (absolute), net_work_J/pred_net_work_J (signed trapezoidal work), net_work_bias_pct, path_scale_error_pct (absolute net-work difference / sum of absolute trapezoidal reference work ×100). Group metrics specimen-equal-weighted; repeated seeds not independent specimens.
+- `numerical/source_evidence.zip:final_states.csv.gz`: case and lateral_step identify accepted lateral states; P_N (axial load), top_disp_mm (lateral displacement), lateral_force_N (reaction), max_abs_curvature_per_mm, confinement_mm (assumed spacing), interface_flag, history fields and dimensionless threshold proxies Is/Ic/Icc (not real damage grades), state_audit (archival audit), dWh_J (incremental horizontal work); `experimental_damage_label_available` is false.
+- V85 data are separate diagnostic evidence, not training data. GCI is conditional and not full-path mesh objectivity.
+- Mechanics metrics retain raw force vs conditional Type IV force separation. Old filenames contain typeIII legacy naming, numerical formula is Type IV.
