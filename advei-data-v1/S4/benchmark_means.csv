@@ -1,0 +1,13 @@
+role,model,mean_NRMSE_pct
+V6_diagnostic,CNN_LSTM,11.191226659761313
+V6_diagnostic,ExtraTrees_scaled,0.7904952769425474
+V6_diagnostic,LSTM,9.42940070147195
+historical_mixed,CNN_LSTM,10.450327065332347
+historical_mixed,ExtraTrees_scaled,0.38960065285111356
+historical_mixed,LSTM,11.273631276159607
+large_extrapolation,CNN_LSTM,44.34662305855452
+large_extrapolation,ExtraTrees_scaled,33.126320060804844
+large_extrapolation,LSTM,46.58703007422955
+validation,CNN_LSTM,8.22993699432092
+validation,ExtraTrees_scaled,0.394535887940456
+validation,LSTM,8.588858196375883

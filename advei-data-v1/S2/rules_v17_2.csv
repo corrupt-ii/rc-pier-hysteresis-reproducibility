@@ -1,0 +1,21 @@
+rule_id,name,description,status,verification_level
+R01,NUMERIC_LABELS_NOT_EXPERIMENTAL,Numerical cases must explicitly declare no experimental damage labels.,PASS,source_recomputed
+R02,FEATURE_TARGET_SEPARATION,Input features must be disjoint from targets and derived damage/reference indices.,PASS,source_recomputed
+R03,COMPLETE_CASE_HOLDOUT,Low-drift blind evaluation must hold out complete configurations.,PASS_METADATA_ONLY,case_counts_and_declared_split
+R04,SAMPLING_UNIT_DECLARED,Evidence datasets must declare independent sampling unit and clustering.,PASS,graph_structural
+R05,WORK_IS_NOT_DISSIPATED_ENERGY,Signed net external work must not be relabelled as irreversible dissipated energy.,PASS,source_recomputed
+R06,GCI_SCOPE_BOUNDED,GCI must retain the 116-state common pre-peak scope; no peak/post-peak claim.,INSUFFICIENT_EVIDENCE,metadata_only
+R07,DIGITIZATION_PROVENANCE,Image-digitized material points must remain screenshot-derived visual envelopes.,PASS,recovered_digitization_table
+R08,SPALLING_SPECIMEN_CLUSTERING,28 spalling observations must be grouped within five specimens and LOSO folds.,PASS_METADATA_ONLY,historical_row_identity_only
+R09,SPECIMEN_OVERLAP_RECORDED,Five overlapping specimens must be linked and not double-counted.,PASS,source_recomputed
+R10,EXTERNAL_VALIDATION_LIMITED,External buckling check must report n=2 and marginal-domain extrapolation.,PASS,source_recomputed
+R11,MISSING_LABELS_REMAIN_UNKNOWN,"Missing labels must remain unknown, not silently changed to zero.",PASS,source_recomputed
+R12,AXIAL_RATIO_DEFINITIONS_SEPARATE,Paper ratio 0.4 and fc30 gross-area ratio 0.191453 must remain distinct.,PASS,graph_structural
+R13,ASSUMPTION_STATUS_TYPED,"Adopted, assumed, heuristic and derived parameters must have separate evidence statuses.",PASS,graph_structural
+R14,PATCH113_STATUS_PRESERVED,"PATCH113 physical_validation, formal_GCI and AI_label_ready flags must remain false.",PASS,recovered_solver_summary
+R15,COMPONENT_VALIDATION_PARTIAL,Component peak-force and work mismatches must remain visible.,PASS,recovered_component_summary_recomputed
+R16,NO_SAFETY_CLASSIFICATION,Graph must block real-bridge safety grading and field deployment claims.,PASS_METADATA_ONLY,graph_structural
+R17,PROVENANCE_FIELDS_COVERED,"Core case, specimen, observation, digitization, anchor and GCI source fields must be populated.",INSUFFICIENT_EVIDENCE,partial_source_recomputed
+R18,EVIDENCE_STREAMS_SEPARATE,Numerical surrogate and report-derived experimental damage streams must remain distinct.,PASS,source_recomputed
+R19,EXTERNAL_SCOREABLE_CASE_COUNT,Six reserved external records must not be represented as six scored buckling cases.,PASS,source_recomputed
+R20,MATERIAL_POINT_UNIT,76 digitized coordinates must not be treated as 76 independent specimens.,PASS,recovered_digitization_table

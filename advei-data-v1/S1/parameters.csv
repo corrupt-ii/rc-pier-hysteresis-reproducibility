@@ -1,0 +1,7 @@
+Parameter Category,Key Input Values,Evidence Classification
+Geometry & Reinforcement,"H=6,700 mm, D=1,000 mm, 22Φ22 longitudinal bars, Φ8 hoops",Literature geometry benchmark[2]
+Reference Axial Load,"N0=4,511 kN (scaled over 0.50–1.00 N0 parametric protocols)",Literature reference axial force[2]
+Cover Concrete (Concrete02),"fc=−30 MPa, εc0=−0.002, fcu=−6 MPa, εU=−0.006, λ=0.1, ft=2 MPa, Ets=200 MPa",Engineering assumption (C30 from[2]; softening assumed)
+Longitudinal Steel (Steel02),"HRB400, fy=400 MPa, Es=200 GPa, b=0.01, R0=18, cR1=0.925, cR2=0.15",Engineering assumption
+Confined Core (S100 / S150),"fyh=300 MPa, pitch 100 / 150 mm; peaks −32.088 MPa (εcc0=−0.002139) / −31.323 MPa (εcc0=−0.002088)",Heuristic Mander-based estimate[29] (uncalibrated)
+Clear Concrete Cover,50 mm (measured to outer face of transverse hoops),Engineering assumption

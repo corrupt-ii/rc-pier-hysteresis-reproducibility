@@ -1,0 +1,3 @@
+model,mean_NRMSE_pct,terminal_agreement_pct,mean_abs_first_crossing_error_steps
+ExtraTrees,1.5144486991139847,100,308.25
+PositiveLSTM,8.536460306310824,100,575.0

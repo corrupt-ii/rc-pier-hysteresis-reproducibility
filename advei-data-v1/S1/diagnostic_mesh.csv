@@ -1,0 +1,6 @@
+Configuration (Upper Elements / Step),Valid States,Peak Force (kN),Peak Disp. (mm),Force at 134 mm (kN)
+1 upper element / 0.125 mm,730,368.995,62.2500,161.668
+2 upper elements / 0.0625 mm (fine step),"1,346",368.757,62.5625,161.831
+2 upper elements / 0.125 mm,730,368.757,62.5000,161.831
+4 upper elements / 0.125 mm,730,368.738,62.6250,161.844
+8 upper elements / 0.125 mm,730,368.732,62.6250,161.847
